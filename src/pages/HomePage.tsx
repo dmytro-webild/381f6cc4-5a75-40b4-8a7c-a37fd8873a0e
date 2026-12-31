@@ -59,7 +59,7 @@ export default function HomePage() {
             {
               serif: "Daily",
               title: "Morning",
-              description: "Forged in the Mornings — a free live reading every day at 9 AM Mountain built around recovery, grit, and Norse tradition. Primarily on Facebook and YouTube, with Instagram next and TikTok last.",
+              description: "Forged in the Mornings — a free live reading every day at 9 AM Mountain built around recovery, grit, and Norse tradition. Primarily on Facebook and YouTube, also on Instagram (@the.resilient.north) and TikTok.",
               imageSrc: "https://img.b2bpic.net/free-photo/determined-climber-gazes-sky-rocky-mountain-tops_482257-125483.jpg",
               imageAlt: "Determined climber gazes at the sky and rocky mountain tops",
               href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr",
@@ -112,11 +112,15 @@ export default function HomePage() {
               href: "https://www.youtube.com/@theresilientnorth"
             },
             {
+              text: "Instagram",
+              href: "https://www.instagram.com/the.resilient.north/"
+            },
+            {
               text: "TikTok",
               href: "https://www.tiktok.com/@resilient.north"
             }
           ]}
-          note="Primary lives: Facebook & YouTube · Instagram coming soon · TikTok last"
+          note="Primary lives: Facebook & YouTube · also on Instagram (@the.resilient.north) & TikTok"
         />
       </div>
 
@@ -179,7 +183,7 @@ export default function HomePage() {
               features: [
                 "Facebook — The Resilient North (primary)",
                 "YouTube — @theresilientnorth (primary)",
-                "Instagram (coming soon) · TikTok last"
+                "Instagram — @the.resilient.north · TikTok last"
               ],
               cta: {
                 text: "Facebook",
@@ -235,11 +239,11 @@ export default function HomePage() {
           items={[
             {
               title: "What is Forged in the Mornings?",
-              description: "A short live reading every day at 9 AM Mountain, built around recovery, grit, and Norse tradition. Lives run primarily on Facebook and YouTube, with Instagram next and TikTok last."
+              description: "A short live reading every day at 9 AM Mountain, built around recovery, grit, and Norse tradition. Lives run primarily on Facebook and YouTube, and you can also find us on Instagram (@the.resilient.north) and TikTok."
             },
             {
               title: "Where can I follow and watch?",
-              description: "Watch live each morning on Facebook (The Resilient North) and YouTube (@theresilientnorth). You can also follow along on TikTok (@resilient.north), and Instagram is coming soon."
+              description: "Watch live each morning on Facebook (The Resilient North) and YouTube (@theresilientnorth). You can also follow along on Instagram (@the.resilient.north) and TikTok (@resilient.north)."
             },
             {
               title: "Where can I find the books?",
