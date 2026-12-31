@@ -31,8 +31,8 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Watch Live on TikTok",
-            href: "https://www.tiktok.com/@resilient.north"
+            text: "Watch Live",
+            href: "#pricing-silver-tiers"
           }}
           contact={[
             {
@@ -40,7 +40,7 @@ export default function Layout() {
               href: "#contact-form-portrait"
             },
             {
-              label: "@resilient.north",
+              label: "TikTok (@resilient.north)",
               href: "https://www.tiktok.com/@resilient.north"
             }
           ]}
@@ -86,6 +86,15 @@ export default function Layout() {
           socialsTitle="Connect"
           socials={[
             {
+              label: "Facebook"
+            },
+            {
+              label: "YouTube"
+            },
+            {
+              label: "Instagram"
+            },
+            {
               label: "TikTok",
               href: "https://www.tiktok.com/@resilient.north"
             },
@@ -94,8 +103,8 @@ export default function Layout() {
               href: "#contact-form-portrait"
             }
           ]}
-          buttonText="Follow on TikTok"
-          buttonHref="https://www.tiktok.com/@resilient.north"
+          buttonText="Get live updates"
+          buttonHref="#contact-form-portrait"
           legal={[
             {
               label: "Privacy policy",
