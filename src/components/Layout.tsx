@@ -44,6 +44,10 @@ export default function Layout() {
               href: "https://www.youtube.com/@theresilientnorth"
             },
             {
+              label: "Instagram (@the.resilient.north)",
+              href: "https://www.instagram.com/the.resilient.north/"
+            },
+            {
               label: "TikTok (@resilient.north)",
               href: "https://www.tiktok.com/@resilient.north"
             },
@@ -103,7 +107,7 @@ export default function Layout() {
             },
             {
               label: "Instagram",
-              note: "Coming soon"
+              href: "https://www.instagram.com/the.resilient.north/"
             },
             {
               label: "TikTok",
