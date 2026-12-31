@@ -8,7 +8,7 @@ import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackgro
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Link = { label: string; href?: string };
+type Link = { label: string; href?: string; note?: string };
 
 type FooterTabPanelProps = {
   titleHeavy?: string;
@@ -59,10 +59,21 @@ const FooterTabPanel = ({
         {title && <p className="text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-muted-foreground">{title}</p>}
         <ul className="flex flex-col items-center gap-1">
           {links.map((link, index) => (
-            <li key={index}>
-              <a href={link.href ?? "#"} className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%] transition-opacity duration-[var(--dur-fast)] hover:opacity-60">
-                {link.label}
-              </a>
+            <li key={`${link.label}-${index}`}>
+              {link.href ? (
+                <a href={link.href} className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%] transition-opacity duration-[var(--dur-fast)] hover:opacity-60">
+                  {link.label}
+                </a>
+              ) : (
+                <div className="flex flex-wrap items-baseline justify-center gap-x-2">
+                  <span className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%]">
+                    {link.label}
+                  </span>
+                  <span className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                    {link.note ?? "soon"}
+                  </span>
+                </div>
+              )}
             </li>
           ))}
         </ul>

@@ -27,8 +27,8 @@ export default function HomePage() {
           title="The Resilient North"
           serifTitle="FORGED, NOT FINISHED."
           primaryButton={{
-            text: "Watch Live on TikTok",
-            href: "https://www.tiktok.com/@resilient.north"
+            text: "Watch Live Daily",
+            href: "#pricing-silver-tiers"
           }}
           secondaryButton={{
             text: "Explore the books",
@@ -50,11 +50,11 @@ export default function HomePage() {
             {
               serif: "Daily",
               title: "Morning",
-              description: "Forged in the Mornings live at 9 AM Mountain with folklore and grit.",
+              description: "Forged in the Mornings live at 9 AM Mountain — primarily on Facebook and YouTube, plus Instagram and TikTok.",
               imageSrc: "https://img.b2bpic.net/free-photo/determined-climber-gazes-sky-rocky-mountain-tops_482257-125483.jpg",
               imageAlt: "Determined climber gazes at the sky and rocky mountain tops",
-              href: "#hero",
-              linkText: "Watch Live"
+              href: "#pricing-silver-tiers",
+              linkText: "Where to Watch"
             },
             {
               serif: "The",
@@ -148,15 +148,15 @@ export default function HomePage() {
               name: "Daily",
               price: "$0",
               period: "every morning",
-              description: "Join Forged in the Mornings live every day on TikTok.",
+              description: "Join Forged in the Mornings live every day — primarily on Facebook and YouTube.",
               features: [
-                "TikTok Live at 9 AM Mountain",
-                "Daily readings",
-                "Shared morning reflection"
+                "Facebook & YouTube (primary)",
+                "Instagram, then TikTok",
+                "Daily readings at 9 AM Mountain"
               ],
               cta: {
-                text: "Watch live",
-                href: "https://www.tiktok.com/@resilient.north"
+                text: "Get live updates",
+                href: "#contact-form-portrait"
               }
             },
             {
@@ -189,7 +189,7 @@ export default function HomePage() {
           items={[
             {
               title: "What is Forged in the Mornings?",
-              description: "A short live reading every day at 9 AM Mountain on TikTok, built around recovery, grit, and Norse tradition."
+              description: "A short live reading every day at 9 AM Mountain, built around recovery, grit, and Norse tradition. Lives run primarily on Facebook and YouTube, with Instagram next and TikTok last."
             },
             {
               title: "Where can I find the books?",
