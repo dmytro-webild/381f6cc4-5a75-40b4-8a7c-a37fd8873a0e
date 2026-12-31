@@ -3,10 +3,13 @@ import ServicesSplitCoverSlide from "@/components/sections/features/ServicesSpli
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
 import PricingSilverTiers from "@/components/sections/pricing/PricingSilverTiers";
+import BooksAmazonCatalog from "@/components/sections/features/BooksAmazonCatalog";
 import FaqTwoVoiceAccordion from "@/components/sections/faq/FaqTwoVoiceAccordion";
 import ContactFormPortrait from "@/components/sections/contact/ContactFormPortrait";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
 import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
+
+const AMAZON_AUTHOR_URL = "https://www.amazon.com/stores/Josh-Snyder/author/B0HRBQGZHB?ref=ap_rdr&shoppingPortalEnabled=true";
 
 export default function HomePage() {
   return (
@@ -68,20 +71,20 @@ export default function HomePage() {
             {
               serif: "The",
               title: "Reader",
-              description: "Forged, Not Finished — one short daily page to steady your mind and rebuild after adversity. $24.99 paperback · $6.99 ebook.",
+              description: "Forged, Not Finished: Ancient Norse Wisdom for a Life Still Becoming — one short daily page to steady your mind and rebuild after adversity. $24.99 paperback · $6.99 Kindle · hardcover on Amazon.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-woman-wearing-linen-clothing-home_23-2150695675.jpg",
               imageAlt: "Front view woman wearing linen clothing at home",
-              href: "#pricing-silver-tiers",
-              linkText: "See Edition"
+              href: AMAZON_AUTHOR_URL,
+              linkText: "Buy on Amazon"
             },
             {
               serif: "The",
               title: "Ravenwick",
-              description: "The Ravenwick Stories — warm, adventurous kids books with hidden wooden wolf tokens tucked inside for readers who look closely. $12.99 paperback · $5.99 ebook.",
+              description: "Adventures in the North — Ætt 1: The Ravenwick Stories and Ætt II: The Völva’s Tales. Warm, adventurous kids books with hidden wooden wolf tokens tucked inside for readers who look closely. $12.99 paperback · $5.99 Kindle.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-smiley-man-reading_23-2150062126.jpg",
               imageAlt: "Front view smiley man reading",
-              href: "#pricing-silver-tiers",
-              linkText: "See Edition"
+              href: AMAZON_AUTHOR_URL,
+              linkText: "Shop on Amazon"
             }
           ]}
           coverImageSrc="https://img.b2bpic.net/free-photo/mystery-fog-shrouds-tranquil-scene-wilderness-adventure-generated-by-ai_188544-21004.jpg"
@@ -118,6 +121,10 @@ export default function HomePage() {
             {
               text: "TikTok",
               href: "https://www.tiktok.com/@resilient.north"
+            },
+            {
+              text: "Amazon Books",
+              href: AMAZON_AUTHOR_URL
             }
           ]}
           note="Primary lives: Facebook & YouTube · also on Instagram (@the.resilient.north) & TikTok"
@@ -197,34 +204,114 @@ export default function HomePage() {
             {
               name: "Kids Books",
               price: "$12.99",
-              period: "paperback · $5.99 ebook",
-              description: "The Ravenwick Stories — warm, adventurous tales with hidden wooden wolves inside.",
+              period: "paperback · $5.99 Kindle",
+              description: "Ætt 1: The Ravenwick Stories & Ætt II: The Völva’s Tales — adventurous kids books with hidden wooden wolves inside.",
               features: [
                 "Paperback — $12.99",
-                "Ebook — $5.99",
+                "Kindle — $5.99 ($9.99 The First Hoard)",
                 "Hidden wooden wolf tokens"
               ],
               cta: {
-                text: "Get release updates",
-                href: "#contact-form-portrait"
+                text: "Shop on Amazon",
+                href: AMAZON_AUTHOR_URL
               }
             },
             {
               name: "Forged, Not Finished",
               price: "$24.99",
-              period: "paperback · $6.99 ebook",
-              description: "The daily reader — one short page each morning to steady your mind.",
+              period: "paperback · $6.99 Kindle",
+              description: "Ancient Norse Wisdom for a Life Still Becoming — one short daily page each morning to steady your mind.",
               features: [
-                "Paperback — $24.99",
-                "Ebook — $6.99",
+                "Paperback — $24.99 · Hardcover on Amazon",
+                "Kindle — $6.99 (Kindle+ available)",
                 "Companion to the daily lives"
               ],
               featured: true,
               badge: "Daily reader",
               cta: {
-                text: "Get release updates",
-                href: "#contact-form-portrait"
+                text: "Buy on Amazon",
+                href: AMAZON_AUTHOR_URL
               }
+            }
+          ]}
+        />
+      </div>
+
+      <div id="books-amazon" data-webild-section="BooksAmazonCatalog" data-webild-section-id="BooksAmazonCatalog-1" data-section="books-amazon">
+        <BooksAmazonCatalog
+          eyebrow="Josh Snyder · 17 titles on Amazon"
+          heavyTitle="Browse"
+          serifTitle="the books"
+          description="Available directly on Josh Snyder’s Amazon author page — including Forged, Not Finished, The Ravenwick Stories, and The Völva’s Tales."
+          ctaText="See all 17 titles"
+          ctaHref={AMAZON_AUTHOR_URL}
+          items={[
+            {
+              title: "Forged, Not Finished",
+              subtitle: "Ancient Norse Wisdom for a Life Still Becoming",
+              series: "Daily reader",
+              price: "$6.99 Kindle · $24.99 paperback",
+              format: "Kindle+ · Hardcover on Amazon",
+              imageSrc: "https://m.media-amazon.com/images/I/81EDhLysBmL._AC_CR0%2C0%2C0%2C0_SY315_.jpg",
+              imageAlt: "Cover of Forged, Not Finished: Ancient Norse Wisdom for a Life Still Becoming by Josh Snyder",
+              href: AMAZON_AUTHOR_URL
+            },
+            {
+              title: "The Ravenwick Stories: The First Hoard",
+              series: "Collection · Ætt 1: The Ravenwick Stories",
+              price: "$9.99 Kindle",
+              format: "Kindle+ · Paperback on Amazon",
+              imageSrc: "https://m.media-amazon.com/images/I/71qXlqysf2L._AC_CR0%2C0%2C0%2C0_SY315_.jpg",
+              imageAlt: "Cover of The Ravenwick Stories: The First Hoard by Josh Snyder",
+              href: AMAZON_AUTHOR_URL
+            },
+            {
+              title: "Freydis and the House by the Water",
+              series: "Book 1 of 10 · Ætt 1: The Ravenwick Stories",
+              price: "$5.99 Kindle",
+              format: "Kindle+ · Paperback on Amazon",
+              imageSrc: "https://m.media-amazon.com/images/I/A1Cqz5sd0XL._AC_CR0%2C0%2C0%2C0_SY315_.jpg",
+              imageAlt: "Cover of Freydis and the House by the Water by Josh Snyder",
+              href: AMAZON_AUTHOR_URL
+            },
+            {
+              title: "The Children by the Woods",
+              series: "Book 2 of 10 · Ætt 1: The Ravenwick Stories",
+              price: "$5.99 Kindle",
+              format: "Kindle+ · Paperback on Amazon",
+              imageSrc: "https://m.media-amazon.com/images/I/61sc1N0pmfL._AC_CR0%2C0%2C0%2C0_SY315_.jpg",
+              imageAlt: "Cover of The Children by the Woods by Josh Snyder",
+              href: AMAZON_AUTHOR_URL
+            },
+            {
+              title: "The Boat We Built Together",
+              series: "Book 4 of 10 · Ætt 1: The Ravenwick Stories",
+              price: "$5.99 Kindle · $12.99 paperback",
+              format: "Kindle & Paperback on Amazon",
+              imageSrc: "https://m.media-amazon.com/images/I/81j73tu2WQL._AC_CR0%2C0%2C0%2C0_SY315_.jpg",
+              imageAlt: "Cover of The Boat We Built Together by Josh Snyder",
+              href: AMAZON_AUTHOR_URL
+            },
+            {
+              title: "The Tree That Holds the World",
+              series: "Book 4 of 5 · Ætt II: The Völva’s Tales",
+              price: "$12.99 paperback",
+              format: "Paperback on Amazon",
+              imageSrc: "https://m.media-amazon.com/images/I/71hBnTblwqL._AC_CR0%2C0%2C0%2C0_SY315_.jpg",
+              imageAlt: "Cover of The Tree That Holds the World by Josh Snyder",
+              href: AMAZON_AUTHOR_URL
+            }
+          ]}
+          series={[
+            {
+              name: "Ætt 1: The Ravenwick Stories",
+              count: "10 books + collection",
+              titles: "Freydis and the House by the Water · The Children by the Woods · A Place at our Fire · The Boat We Built Together · The Boat That Carries Too Much · The Gift of Uppsala · The Stories of the Gods · The Stormy Voyage Home · Skadi and the Wild Wind · The Feast of a Hundred Hands · The First Hoard"
+            },
+            {
+              name: "Ætt II: The Völva’s Tales",
+              count: "5-book series",
+              titles: "Where Fire Met Ice · The World Made from a Giant · The First Breath · The Tree That Holds the World · 5th title on Amazon"
             }
           ]}
         />
@@ -247,11 +334,11 @@ export default function HomePage() {
             },
             {
               title: "Where can I find the books?",
-              description: "Forged, Not Finished and The Ravenwick Stories are listed above with current paperback and ebook pricing. Direct store links are coming soon — sign up below for release updates."
+              description: "All 17 titles are available directly on Josh Snyder’s Amazon author page — including Forged, Not Finished: Ancient Norse Wisdom for a Life Still Becoming, Adventures in the North — Ætt 1: The Ravenwick Stories, and Ætt II: The Völva’s Tales."
             },
             {
               title: "How much are the books?",
-              description: "Kids books are the most affordable at $12.99 in paperback and $5.99 as ebooks. Forged, Not Finished is $24.99 in paperback and $6.99 as an ebook."
+              description: "Individual kids books are $12.99 in paperback and $5.99 on Kindle (The First Hoard collection is $9.99 on Kindle). Forged, Not Finished is $24.99 in paperback, $6.99 on Kindle, and also offered in hardcover on Amazon. Select titles are included with Kindle+."
             },
             {
               title: "What are the hidden wooden wolves?",
@@ -266,7 +353,7 @@ export default function HomePage() {
         <ContactFormPortrait
           heavyTitle="Updates"
           serifTitle="& Releases"
-          description="Sign up for Forged in the Mornings reminders (daily at 9 AM Mountain on Facebook and YouTube), plus announcements when direct book links and new Ravenwick stories go live."
+          description="Sign up for Forged in the Mornings reminders (daily at 9 AM Mountain on Facebook and YouTube), plus announcements when new Ravenwick and Völva’s Tales releases go live."
           fields={[
             {
               name: "name",
