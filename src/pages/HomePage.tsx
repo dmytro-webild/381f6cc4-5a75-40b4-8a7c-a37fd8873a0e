@@ -16,7 +16,7 @@ export default function HomePage() {
       />
 
       <LoaderMonogramDraw
-        label="Rise"
+        label="The Resilient North"
         onComplete={() => {}}
       />
 
@@ -24,7 +24,7 @@ export default function HomePage() {
         <HeroShrinkSignedCard
           introDelay={2.6}
           eyebrow="Live daily at 9 AM Mountain · Facebook & YouTube"
-          title="Rise"
+          title="The Resilient North"
           serifTitle="FORGED, NOT FINISHED."
           primaryButton={{
             text: "Watch Live Daily",
@@ -40,7 +40,16 @@ export default function HomePage() {
             "For others, adversity is the end",
             "For us, it is the forge"
           ]}
-          ariaLabel="Introduction to Rise"
+          signaturePaths={[
+            "M111 86 C115 65 120 44 126 23",
+            "M115 27 C139 14 171 15 169 33 C167 49 141 55 120 55 C136 56 147 68 159 82 C163 86 168 85 174 79",
+            "M191 49 C187 60 183 73 183 80 C183 86 189 86 199 76",
+            "M195 33 L197 31",
+            "M239 50 C234 44 217 45 215 54 C214 61 236 62 235 74 C234 84 216 86 209 79",
+            "M253 66 C268 66 286 60 286 52 C286 46 270 46 260 56 C250 67 250 82 266 83 C278 84 288 78 296 71",
+            "M94 99 C160 91 236 89 310 95"
+          ]}
+          ariaLabel="Introduction to The Resilient North"
         />
       </div>
 
@@ -84,14 +93,14 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
         <AboutTwoVoiceStatement
-          monogram="Rise"
+          monogram="TRN"
           label="Founder's mission"
           text="With Norse tradition and recovery, Josh Snyder helps you rebuild after adversity."
           serifWords={[
             "rebuild",
             "adversity"
           ]}
-          description="Rise brings together Forged in the Mornings — a free daily live reading at 9 AM Mountain — with Forged, Not Finished and The Ravenwick Stories."
+          description="The Resilient North brings together Forged in the Mornings — a free daily live reading at 9 AM Mountain — with Forged, Not Finished and The Ravenwick Stories."
           links={[
             {
               text: "Facebook",
@@ -113,7 +122,7 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
-          monogram="Rise"
+          monogram="The Resilient North"
           heavyTitle="What readers"
           serifTitle="say"
           items={[
@@ -168,7 +177,7 @@ export default function HomePage() {
               period: "every morning · 9 AM Mountain",
               description: "Forged in the Mornings — join the live reading every day, free.",
               features: [
-                "Facebook — Rise (primary)",
+                "Facebook — The Resilient North (primary)",
                 "YouTube — @theresilientnorth (primary)",
                 "Instagram (coming soon) · TikTok last"
               ],
@@ -230,7 +239,7 @@ export default function HomePage() {
             },
             {
               title: "Where can I follow and watch?",
-              description: "Watch live each morning on Facebook (Rise) and YouTube (@theresilientnorth). You can also follow along on TikTok (@resilient.north), and Instagram is coming soon."
+              description: "Watch live each morning on Facebook (The Resilient North) and YouTube (@theresilientnorth). You can also follow along on TikTok (@resilient.north), and Instagram is coming soon."
             },
             {
               title: "Where can I find the books?",
