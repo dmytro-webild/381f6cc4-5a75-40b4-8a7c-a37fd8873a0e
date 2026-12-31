@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="silver" data-card="filled" data-pattern="contour">
       <header data-webild-section="Header">
         <NavbarMonogramSilver
-          brand="The Resilient North"
+          brand="Rise"
           navItems={[
             {
               name: "Mornings",
@@ -36,7 +36,7 @@ export default function Layout() {
           }}
           contact={[
             {
-              label: "Facebook (The Resilient North)",
+              label: "Facebook (Rise)",
               href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr"
             },
             {
