@@ -59,7 +59,7 @@ export default function HomePage() {
             {
               serif: "The",
               title: "Reader",
-              description: "Forged, Not Finished: one short daily page to steady your mind each day.",
+              description: "Forged, Not Finished: one short daily page to steady your mind each day. $24.99 paperback · $6.99 ebook.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-woman-wearing-linen-clothing-home_23-2150695675.jpg",
               imageAlt: "Front view woman wearing linen clothing at home",
               href: "#pricing-silver-tiers",
@@ -142,7 +142,8 @@ export default function HomePage() {
       <div id="pricing-silver-tiers" data-webild-section="PricingSilverTiers" data-webild-section-id="PricingSilverTiers-1" data-section="pricing-silver-tiers">
         <PricingSilverTiers
           heavyTitle="Free daily,"
-          serifTitle="print when ready"
+          serifTitle="books when ready"
+          description="Join the morning live reading for free, or pick up a paperback or ebook when you're ready."
           items={[
             {
               name: "Daily",
@@ -160,17 +161,32 @@ export default function HomePage() {
               }
             },
             {
-              name: "Print",
-              price: "From $18",
-              period: "per print edition",
-              description: "Bring home the daily reader and The Ravenwick Stories.",
+              name: "Kids Books",
+              price: "$12.99",
+              period: "paperback · $5.99 ebook",
+              description: "The most affordable paperback and ebook editions in the collection.",
               features: [
-                "Print editions",
-                "Ravenwick lore",
+                "Paperback — $12.99",
+                "Ebook — $5.99",
                 "Release updates"
               ],
+              cta: {
+                text: "View books",
+                href: "#services"
+              }
+            },
+            {
+              name: "Forged, Not Finished",
+              price: "$24.99",
+              period: "paperback · $6.99 ebook",
+              description: "The daily reader — one short page to steady your mind each day.",
+              features: [
+                "Paperback — $24.99",
+                "Ebook — $6.99",
+                "Daily reader edition"
+              ],
               featured: true,
-              badge: "Most popular",
+              badge: "Daily reader",
               cta: {
                 text: "View books",
                 href: "#services"
@@ -194,6 +210,10 @@ export default function HomePage() {
             {
               title: "Where can I find the books?",
               description: "Each book has its own page here, with editor placeholders ready for final cover art and Amazon links."
+            },
+            {
+              title: "How much are the books?",
+              description: "Kids books are the most affordable at $12.99 in paperback and $5.99 as ebooks. Forged, Not Finished is $24.99 in paperback and $6.99 as an ebook."
             },
             {
               title: "What are the hidden wooden wolves?",
