@@ -18,6 +18,10 @@ export default function Layout() {
               href: "#about"
             },
             {
+              name: "Books",
+              href: "#books-amazon"
+            },
+            {
               name: "Editions",
               href: "#pricing-silver-tiers"
             },
@@ -35,6 +39,10 @@ export default function Layout() {
             href: "#pricing-silver-tiers"
           }}
           contact={[
+            {
+              label: "Amazon Author Page (Josh Snyder)",
+              href: "https://www.amazon.com/stores/Josh-Snyder/author/B0HRBQGZHB?ref=ap_rdr&shoppingPortalEnabled=true"
+            },
             {
               label: "Facebook (The Resilient North)",
               href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr"
@@ -76,7 +84,7 @@ export default function Layout() {
             },
             {
               label: "Books & Stories",
-              href: "#services"
+              href: "#books-amazon"
             },
             {
               label: "About",
@@ -91,8 +99,8 @@ export default function Layout() {
               href: "#faq-two-voice-accordion"
             },
             {
-              label: "Shop",
-              href: "#pricing-silver-tiers"
+              label: "Shop on Amazon",
+              href: "https://www.amazon.com/stores/Josh-Snyder/author/B0HRBQGZHB?ref=ap_rdr&shoppingPortalEnabled=true"
             }
           ]}
           socialsTitle="Connect"
@@ -114,8 +122,8 @@ export default function Layout() {
               href: "https://www.tiktok.com/@resilient.north"
             },
             {
-              label: "Updates",
-              href: "#contact-form-portrait"
+              label: "Amazon",
+              href: "https://www.amazon.com/stores/Josh-Snyder/author/B0HRBQGZHB?ref=ap_rdr&shoppingPortalEnabled=true"
             }
           ]}
           buttonText="Get live updates"
