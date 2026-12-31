@@ -23,7 +23,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="Live daily at 9 AM Mountain"
+          eyebrow="Live daily at 9 AM Mountain · Facebook & YouTube"
           title="The Resilient North"
           serifTitle="FORGED, NOT FINISHED."
           primaryButton={{
@@ -50,29 +50,29 @@ export default function HomePage() {
             {
               serif: "Daily",
               title: "Morning",
-              description: "Forged in the Mornings live at 9 AM Mountain — primarily on Facebook and YouTube, plus Instagram and TikTok.",
+              description: "Forged in the Mornings — a free live reading every day at 9 AM Mountain built around recovery, grit, and Norse tradition. Primarily on Facebook and YouTube, with Instagram next and TikTok last.",
               imageSrc: "https://img.b2bpic.net/free-photo/determined-climber-gazes-sky-rocky-mountain-tops_482257-125483.jpg",
               imageAlt: "Determined climber gazes at the sky and rocky mountain tops",
-              href: "#pricing-silver-tiers",
-              linkText: "Where to Watch"
+              href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr",
+              linkText: "Watch on Facebook"
             },
             {
               serif: "The",
               title: "Reader",
-              description: "Forged, Not Finished: one short daily page to steady your mind each day. $24.99 paperback · $6.99 ebook.",
+              description: "Forged, Not Finished — one short daily page to steady your mind and rebuild after adversity. $24.99 paperback · $6.99 ebook.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-woman-wearing-linen-clothing-home_23-2150695675.jpg",
               imageAlt: "Front view woman wearing linen clothing at home",
               href: "#pricing-silver-tiers",
-              linkText: "Daily Reader"
+              linkText: "See Edition"
             },
             {
               serif: "The",
               title: "Ravenwick",
-              description: "Warm, adventurous tales from Ravenwick, with hidden wooden wolves inside.",
+              description: "The Ravenwick Stories — warm, adventurous kids books with hidden wooden wolf tokens tucked inside for readers who look closely. $12.99 paperback · $5.99 ebook.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-smiley-man-reading_23-2150062126.jpg",
               imageAlt: "Front view smiley man reading",
               href: "#pricing-silver-tiers",
-              linkText: "Read Stories"
+              linkText: "See Edition"
             }
           ]}
           coverImageSrc="https://img.b2bpic.net/free-photo/mystery-fog-shrouds-tranquil-scene-wilderness-adventure-generated-by-ai_188544-21004.jpg"
@@ -91,6 +91,23 @@ export default function HomePage() {
             "rebuild",
             "adversity"
           ]}
+          description="The Resilient North brings together Forged in the Mornings — a free daily live reading at 9 AM Mountain — with Forged, Not Finished and The Ravenwick Stories."
+          links={[
+            {
+              text: "Facebook",
+              href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr",
+              primary: true
+            },
+            {
+              text: "YouTube",
+              href: "https://www.youtube.com/@theresilientnorth"
+            },
+            {
+              text: "TikTok",
+              href: "https://www.tiktok.com/@resilient.north"
+            }
+          ]}
+          note="Primary lives: Facebook & YouTube · Instagram coming soon · TikTok last"
         />
       </div>
 
@@ -143,53 +160,57 @@ export default function HomePage() {
         <PricingSilverTiers
           heavyTitle="Free daily,"
           serifTitle="books when ready"
-          description="Join the morning live reading for free, or pick up a paperback or ebook when you're ready."
+          description="Join Forged in the Mornings live for free on Facebook or YouTube, or pick up a paperback or ebook when you're ready."
           items={[
             {
               name: "Daily",
               price: "$0",
-              period: "every morning",
-              description: "Join Forged in the Mornings live every day — primarily on Facebook and YouTube.",
+              period: "every morning · 9 AM Mountain",
+              description: "Forged in the Mornings — join the live reading every day, free.",
               features: [
-                "Facebook & YouTube (primary)",
-                "Instagram, then TikTok",
-                "Daily readings at 9 AM Mountain"
+                "Facebook — The Resilient North (primary)",
+                "YouTube — @theresilientnorth (primary)",
+                "Instagram (coming soon) · TikTok last"
               ],
               cta: {
-                text: "Get live updates",
-                href: "#contact-form-portrait"
+                text: "Facebook",
+                href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr"
+              },
+              secondaryCta: {
+                text: "YouTube",
+                href: "https://www.youtube.com/@theresilientnorth"
               }
             },
             {
               name: "Kids Books",
               price: "$12.99",
               period: "paperback · $5.99 ebook",
-              description: "The most affordable paperback and ebook editions in the collection.",
+              description: "The Ravenwick Stories — warm, adventurous tales with hidden wooden wolves inside.",
               features: [
                 "Paperback — $12.99",
                 "Ebook — $5.99",
-                "Release updates"
+                "Hidden wooden wolf tokens"
               ],
               cta: {
-                text: "View books",
-                href: "#services"
+                text: "Get release updates",
+                href: "#contact-form-portrait"
               }
             },
             {
               name: "Forged, Not Finished",
               price: "$24.99",
               period: "paperback · $6.99 ebook",
-              description: "The daily reader — one short page to steady your mind each day.",
+              description: "The daily reader — one short page each morning to steady your mind.",
               features: [
                 "Paperback — $24.99",
                 "Ebook — $6.99",
-                "Daily reader edition"
+                "Companion to the daily lives"
               ],
               featured: true,
               badge: "Daily reader",
               cta: {
-                text: "View books",
-                href: "#services"
+                text: "Get release updates",
+                href: "#contact-form-portrait"
               }
             }
           ]}
@@ -200,7 +221,7 @@ export default function HomePage() {
         <FaqTwoVoiceAccordion
           titleHeavy="Common"
           titleSerif="questions"
-          description="Clear answers on the morning live reading, the book pages, and the hidden wooden wolves inside Ravenwick."
+          description="Clear answers on the morning live reading, where to follow along, the book editions, and the hidden wooden wolves inside Ravenwick."
           linkText="Get live updates"
           items={[
             {
@@ -208,8 +229,12 @@ export default function HomePage() {
               description: "A short live reading every day at 9 AM Mountain, built around recovery, grit, and Norse tradition. Lives run primarily on Facebook and YouTube, with Instagram next and TikTok last."
             },
             {
+              title: "Where can I follow and watch?",
+              description: "Watch live each morning on Facebook (The Resilient North) and YouTube (@theresilientnorth). You can also follow along on TikTok (@resilient.north), and Instagram is coming soon."
+            },
+            {
               title: "Where can I find the books?",
-              description: "Each book has its own page here, with editor placeholders ready for final cover art and Amazon links."
+              description: "Forged, Not Finished and The Ravenwick Stories are listed above with current paperback and ebook pricing. Direct store links are coming soon — sign up below for release updates."
             },
             {
               title: "How much are the books?",
@@ -228,6 +253,7 @@ export default function HomePage() {
         <ContactFormPortrait
           heavyTitle="Updates"
           serifTitle="& Releases"
+          description="Sign up for Forged in the Mornings reminders (daily at 9 AM Mountain on Facebook and YouTube), plus announcements when direct book links and new Ravenwick stories go live."
           fields={[
             {
               name: "name",

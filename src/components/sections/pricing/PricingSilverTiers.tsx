@@ -17,6 +17,7 @@ type Tier = {
   featured?: boolean;
   badge?: string;
   cta?: { text: string; href: string };
+  secondaryCta?: { text: string; href: string };
 };
 
 type PricingSilverTiersProps = {
@@ -97,8 +98,15 @@ const PricingSilverTiers = ({ heavyTitle = "Choose", serifTitle = "Your plan", d
                   ))}
                 </ul>
               )}
-              {tier.cta && (
-                <CharacterStaggerButton unstyled text={tier.cta.text} href={tier.cta.href} className={cn("mt-auto w-full", tier.featured ? "btn-primary" : "btn-secondary")} />
+              {(tier.cta || tier.secondaryCta) && (
+                <div className="mt-auto flex flex-wrap gap-2">
+                  {tier.cta && (
+                    <CharacterStaggerButton unstyled text={tier.cta.text} href={tier.cta.href} className={cn(tier.secondaryCta ? "min-w-0 flex-1" : "w-full", tier.featured ? "btn-primary" : "btn-secondary")} />
+                  )}
+                  {tier.secondaryCta && (
+                    <CharacterStaggerButton unstyled text={tier.secondaryCta.text} href={tier.secondaryCta.href} className="btn-secondary min-w-0 flex-1" />
+                  )}
+                </div>
               )}
               </ColorBlockReveal>
             </li>

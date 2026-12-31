@@ -36,12 +36,20 @@ export default function Layout() {
           }}
           contact={[
             {
-              label: "Email us",
-              href: "#contact-form-portrait"
+              label: "Facebook (The Resilient North)",
+              href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr"
+            },
+            {
+              label: "YouTube (@theresilientnorth)",
+              href: "https://www.youtube.com/@theresilientnorth"
             },
             {
               label: "TikTok (@resilient.north)",
               href: "https://www.tiktok.com/@resilient.north"
+            },
+            {
+              label: "Get live updates",
+              href: "#contact-form-portrait"
             }
           ]}
           logoSrc="https://storage.googleapis.com/webild/generated/logos/381f6cc4-5a75-40b4-8a7c-a37fd8873a0e-1798749789601.png"
@@ -80,19 +88,22 @@ export default function Layout() {
             },
             {
               label: "Shop",
-              href: "#"
+              href: "#pricing-silver-tiers"
             }
           ]}
           socialsTitle="Connect"
           socials={[
             {
-              label: "Facebook"
+              label: "Facebook",
+              href: "https://www.facebook.com/share/1EesNKTBiW/?mibextid=wwXIfr"
             },
             {
-              label: "YouTube"
+              label: "YouTube",
+              href: "https://www.youtube.com/@theresilientnorth"
             },
             {
-              label: "Instagram"
+              label: "Instagram",
+              note: "Coming soon"
             },
             {
               label: "TikTok",

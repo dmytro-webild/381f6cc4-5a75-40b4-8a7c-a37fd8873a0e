@@ -3,14 +3,24 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
+import CharacterStaggerButton from "@/components/library/osmo/buttons/CharacterStaggerButton";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
+
+type ActionLink = {
+  text: string;
+  href: string;
+  primary?: boolean;
+};
 
 type AboutTwoVoiceStatementProps = {
   monogram?: string;
   label?: string;
   text?: string;
   serifWords?: string[];
+  description?: string;
+  links?: ActionLink[];
+  note?: string;
   ariaLabel?: string;
   className?: string;
 };
@@ -22,6 +32,9 @@ const AboutTwoVoiceStatement = ({
   label = "Founder's promise",
   text = "Every traveller who flies with us is a guest, not a passenger.",
   serifWords = ["guest", "passenger"],
+  description,
+  links,
+  note,
   ariaLabel,
   className,
 }: AboutTwoVoiceStatementProps) => {
@@ -60,6 +73,47 @@ const AboutTwoVoiceStatement = ({
             );
           })}
         </h2>
+        {description && (
+          <motion.p
+            initial={reduce ? false : { opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.6 }}
+            transition={{ duration: kit.base, ease: kit.ease, delay: 0.25 }}
+            className="mt-[clamp(1.5rem,3vw,2.5rem)] max-w-[40rem] text-pretty text-[length:var(--text-body-lg)] leading-[1.55] text-muted-foreground"
+          >
+            {description}
+          </motion.p>
+        )}
+        {links && links.length > 0 && (
+          <motion.div
+            initial={reduce ? false : { opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.6 }}
+            transition={{ duration: kit.base, ease: kit.ease, delay: 0.35 }}
+            className="mt-[clamp(1.5rem,3vw,2.25rem)] flex flex-wrap items-center justify-center gap-3"
+          >
+            {links.map((link) => (
+              <CharacterStaggerButton
+                key={`${link.text}-${link.href}`}
+                unstyled
+                text={link.text}
+                href={link.href}
+                className={link.primary ? "btn-primary" : "btn-secondary"}
+              />
+            ))}
+          </motion.div>
+        )}
+        {note && (
+          <motion.p
+            initial={reduce ? false : { opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true, amount: 0.6 }}
+            transition={{ duration: kit.base, ease: kit.ease, delay: 0.45 }}
+            className="mt-[clamp(1rem,2vw,1.5rem)] text-[length:var(--text-label)] font-medium uppercase leading-[1.4] tracking-[var(--label-tracking)] text-muted-foreground"
+          >
+            {note}
+          </motion.p>
+        )}
       </div>
     </section>
   );
